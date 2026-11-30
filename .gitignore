@@ -1,0 +1,17 @@
+.dart_tool/
+.flutter/
+flutter/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+coverage/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+ios/Flutter/ephemeral/
+android/local.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+**/xcuserdata/
